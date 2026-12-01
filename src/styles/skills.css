@@ -1,0 +1,49 @@
+.skills {
+  background: #e1ebdd;
+}
+
+.skills::before {
+  background: linear-gradient(100deg, #e3eddeeb, #e3edde96);
+}
+
+.skills .section-backdrop {
+  object-position: center 34%;
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-top: 1.4rem;
+}
+
+.skill {
+  padding: clamp(1rem, 2.7vw, 1.7rem);
+  border: 1px solid #bacbbb;
+  border-radius: 1.45rem 0.45rem;
+  background: #f6f8eff5;
+}
+
+.skill h3 {
+  font-size: 1.19rem;
+}
+
+.skill p {
+  margin-top: 0.55rem;
+  color: var(--muted);
+}
+
+.skill .skill-tools {
+  margin-top: 0.8rem;
+  padding-top: 0.62rem;
+  border-top: 1px solid #c2d1c3;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+@media (max-width: 40rem) {
+  .skill-grid {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+}

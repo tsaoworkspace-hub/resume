@@ -1,0 +1,95 @@
+.hero {
+  display: grid;
+  min-height: clamp(35rem, 72svh, 49rem);
+  align-items: center;
+  padding-block: 3.25rem;
+  background: #afc3ae;
+}
+
+.hero::before {
+  background: linear-gradient(90deg, #e4efdcf5 0%, #dcebd6de 35%, #c5dac081 65%, #afc7ab25 100%);
+}
+
+.hero .section-backdrop {
+  object-position: center 58%;
+}
+
+.hero-copy {
+  max-width: 44rem;
+}
+
+.hero-rule {
+  width: min(9.5rem, 36%);
+  height: 1px;
+  margin-bottom: 1rem;
+  background: #546d58;
+}
+
+.identity {
+  display: grid;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.identity-face {
+  grid-area: 1 / 1;
+  align-self: start;
+  opacity: 0;
+  transition: opacity 0.28s ease;
+}
+
+.identity-face.is-current {
+  opacity: 1;
+}
+
+.greeting {
+  font-size: clamp(1.02rem, 2vw, 1.35rem);
+  font-weight: 650;
+  letter-spacing: 0.13em;
+}
+
+.display-name {
+  margin-top: 0.36rem;
+  font-size: clamp(3.24rem, 9.4vw, 7.5rem);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.07em;
+}
+
+.identity-face[lang="zh-Hant"] .display-name {
+  letter-spacing: 0.025em;
+}
+
+.hero-role {
+  margin-top: 1.2rem;
+  color: var(--accent);
+  font-weight: 750;
+}
+
+.hero-description {
+  max-width: 33rem;
+  margin-top: 0.25rem;
+  color: #273b2d;
+  font-size: clamp(1rem, 1.7vw, 1.14rem);
+}
+
+@media (max-width: 40rem) {
+  .hero {
+    min-height: min(39rem, 76svh);
+    padding-block: 3.4rem;
+  }
+
+  .hero .section-backdrop {
+    object-position: 57% center;
+  }
+
+  .hero-description {
+    max-width: 24rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .identity-face {
+    transition: none;
+  }
+}

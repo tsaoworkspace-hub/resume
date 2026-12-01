@@ -1,0 +1,39 @@
+.dialog {
+  max-height: calc(100% - 1rem);
+  padding: 0.7rem 1rem 1rem;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.dialog::backdrop {
+  background: #102019e0;
+}
+
+.dialog-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.dialog-heading h2 {
+  font-size: 1.2rem;
+}
+
+.dialog-heading button {
+  min-height: 2.75rem;
+  padding-inline: 0.6rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  cursor: pointer;
+}
+
+.image-viewer {
+  width: min(66rem, 100% - 1rem);
+}
+
+.image-viewer img {
+  width: 100%;
+}
